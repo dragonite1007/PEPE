@@ -1,0 +1,50 @@
+:root{
+    --color-primario-:#00BCD4;
+    --color-Secundario-:#30cddf;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding:0;
+    text-align: center;
+}
+header{
+    background-color: var(--color-primario-);
+    color: #FFFFFF;
+    padding: 20px;
+    position: fixed;
+    right: 0;
+    width: 90%;
+    height: 10%;
+}
+main{
+    padding-top: 30%;
+    
+    height: 80%;
+    text-align: center;
+    position: relative;
+    
+}
+    
+
+footer{
+    height: 10%;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 90%;  
+    right: 0;
+    
+    background-color: var(--color-primario-);
+}
+nav{
+    text-align: center;
+
+    background-color: var(--color-Secundario--);
+    width: 10%;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    
+
+}
